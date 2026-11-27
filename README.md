@@ -42,4 +42,15 @@ This project is a simple stopwatch application built using Pygame. It features a
 - `stopwatch.py`: The main application file.
 - `data.txt`: A text file that stores the elapsed times.
 
+### stopwatch.c
+Install
+```
+sudo apt update
+sudo apt install libsdl2-dev libsdl2-ttf-dev fonts-dejavu-core
+```
 
+Build 
+```
+gcc stopwatch.c -o stopwatch $(pkg-config --cflags --libs sdl2 SDL2_ttf) -lm
+./stopwatch
+```
