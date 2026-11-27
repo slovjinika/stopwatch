@@ -1,3 +1,5 @@
+![stopwatch](stopwatch.png)
+
 ## Stopwatch with Button and Progress
 
 This project is a simple stopwatch application built using Pygame. It features a user interface with a button to start and stop the stopwatch, displays the elapsed time, and tracks progress compared to the previous session.
